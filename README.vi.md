@@ -46,6 +46,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 
 Dùng trình biên dịch C# có sẵn trong Windows (chỉ cú pháp C# 5).
 
+## Góp ý và đóng góp
+
+- Gặp lỗi hoặc muốn thêm tính năng? Tạo một [Issue](https://github.com/tongocbaobao/TangDock-app/issues), ghi phiên bản Windows và các bước làm ra lỗi.
+- Hỏi đáp và ý tưởng: vào [Discussions](https://github.com/tongocbaobao/TangDock-app/discussions).
+- Muốn sửa mã: fork repo rồi gửi pull request. Chỉ dùng cú pháp C# 5, chữ trên giao diện viết dạng `L.T("tiếng Việt", "English")`, và kiểm tra `build.ps1` chạy được.
+
+Đừng đính kèm `dock.json` khi chưa xem lại: file đó liệt kê file và thư mục riêng của bạn.
+
 ## Giấy phép
 
 [MIT](LICENSE)

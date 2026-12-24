@@ -46,6 +46,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 
 Uses the C# compiler included with Windows (C# 5 syntax only).
 
+## Feedback and contributing
+
+- Found a bug or want a feature? Open an [Issue](https://github.com/tongocbaobao/TangDock-app/issues). Please include your Windows version and the steps to reproduce it.
+- Questions and ideas are welcome in [Discussions](https://github.com/tongocbaobao/TangDock-app/discussions).
+- To change the code, fork the repository and send a pull request. Keep to C# 5 syntax, write interface texts as `L.T("tiếng Việt", "English")`, and check that `build.ps1` succeeds.
+
+Do not attach your `dock.json` without reading it first: it lists your own files and folders.
+
 ## License
 
 [MIT](LICENSE)
