@@ -1,0 +1,10 @@
+# Build output
+TangDock.exe
+TangDock.old*.exe
+
+# Personal data: the user's own icons, paths and backups
+dock*.json
+dock*.json.*
+tangdock-*.json
+backup/
+graphify-out/
